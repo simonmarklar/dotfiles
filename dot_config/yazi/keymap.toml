@@ -10,12 +10,18 @@ desc	= "Enter the child directory, or open the file"
 run  	= "plugin smart-enter"
 
 [[mgr.prepend_keymap]]
-on		= ["r", "a"]
+on		= ["R", "a"]
 desc	= "rice - Add or update a dotfile to chezmoi"
 run		= "shell -- chezmoi add %s"
 
 [[mgr.prepend_keymap]]
-on		= ["r", "f"]
+on		= ["R", "r"]
+desc	= "rice - Re-add all dotfiles to chezmoi"
+run		= "shell -- chezmoi re-add"
+
+
+[[mgr.prepend_keymap]]
+on		= ["R", "f"]
 desc	= "rice - forget a dotfile in chezmoi"
 run		= "shell -- chezmoi forget %s"
 

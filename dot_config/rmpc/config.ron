@@ -2,7 +2,7 @@
 #![enable(unwrap_newtypes)]
 #![enable(unwrap_variant_newtypes)]
 (
-    address: "127.0.0.1:6600",
+    address: "@mpd",
     password: None,
     theme: "matugen-updated",
     cache_dir: None,
@@ -107,11 +107,11 @@
             "K":          MoveUp,
             "J":          MoveDown,
             "<C-u>":      UpHalf,
-            "<C-d>":      DownHalf,
+	    "<C-d>":      DownHalf,
             "<C-b>":      PageUp,
-            "<PageUp>":   PageUp,
+            "<PageUp>":   UpHalf,
             "<C-f>":      PageDown,
-            "<PageDown>": PageDown,
+            "<PageDown>": DownHalf,
             "gg":         Top,
             "G":          Bottom,
             "<Space>":    Select,
@@ -275,18 +275,13 @@
                             (kind: Property(Other("label")), default: (kind: Property(Other("label")), default: (kind: Text("no artist")))),
                         ]
                     ),
-
                     (
                         group_by: [[Other("genre")]],
                         sort_by: [[Other("genre")]],
                         format: [
                             (kind: Property(Other("genre")), default: (kind: Property(Other("genre")), default: (kind: Text("no artist")))),
                         ]
-                    ),
-
-                    
-                    
-                    
+                    ),  
                 ]
             )
         )),
